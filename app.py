@@ -1,4 +1,5 @@
 # Fastapi
+import os
 from fastapi import FastAPI, Request
 from pydantic import BaseModel
 from transformers import T5ForConditionalGeneration, T5Tokenizer
@@ -14,9 +15,9 @@ app = FastAPI(title="Text Summarizer App", description="Text Summarization using
 
 # model & tokenizer
 # path = r"C:\Users\shiva\OneDrive\Desktop\Text_summerizer\saved_summary_model"
-# model_path = "/kaggle/input/datasets/vatsaim12004/saved-summary-model/saved_summary_model"
+path = os.path.join(os.path.dirname(__file__), "saved_summary_model")
 
-path = "saved_summary_model"
+
 model = T5ForConditionalGeneration.from_pretrained(path)
 tokenizer = T5Tokenizer.from_pretrained(path)
 

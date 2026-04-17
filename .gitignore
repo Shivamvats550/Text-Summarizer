@@ -1,5 +1,4 @@
-text
-venv
-.vscode
-__pycache__
-saved_summary_model
+# .gitignore
+saved_summary_model/model.safetensors
+venv/
+__pycache__/
