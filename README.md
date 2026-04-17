@@ -1,12 +1,14 @@
 ---
 title: TextSummrizer
-emoji: 🐨
+emoji: 📝
 colorFrom: purple
-colorTo: purple
-sdk: static
+colorTo: blue
+sdk: docker
+app_file: app.py
 pinned: false
 license: other
 short_description: A model that summrize text
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+# Text Summarizer
+A text summarization app built with T5 model and FastAPI.

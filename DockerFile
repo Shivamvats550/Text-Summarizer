@@ -3,7 +3,6 @@ FROM python:3.11-slim
 
 # Set working directory
 WORKDIR /app
-git push space main
 # Copy requirements first (for faster builds)
 COPY requirements.txt .
 
