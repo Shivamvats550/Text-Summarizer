@@ -1,4 +1,3 @@
 # .gitignore
-saved_summary_model/model.safetensors
 venv/
 __pycache__/
